@@ -1,6 +1,28 @@
-last_updated: November 15, 2026
+last_updated: December 03, 2026
 window_days: 365
 papers:
+- title: 'Likelihood inference for cure models: Theory, computation and application'
+  arxiv_id: '2611.36218'
+  url: https://arxiv.org/abs/2611.36218
+  pdf_url: https://arxiv.org/pdf/2611.36218
+  authors: Xinyi Wang, Kai Liu, N. Balakrishnan, Wei Xu
+  date: '2026-11-26'
+  date_display: Nov 26, 2026
+  categories:
+  - stat.ME
+  - stat.CO
+- title: When Do LLMs Model the Right Target? Problem Formulation in High-Stakes Risk
+    Prediction
+  arxiv_id: '2611.23638'
+  url: https://arxiv.org/abs/2611.23638
+  pdf_url: https://arxiv.org/pdf/2611.23638
+  authors: Jennifer Zhang, Amanda Coston
+  date: '2026-11-18'
+  date_display: Nov 18, 2026
+  categories:
+  - cs.CY
+  - cs.LG
+  - stat.ME
 - title: 'From More to Better: Causal Inference and Digital Experimentation in the
     Age of AI'
   arxiv_id: '2611.16335'
