@@ -60,6 +60,7 @@ ARXIV_CATEGORIES = {"stat", "econ", "math.ST", "math.PR", "cs.CY"}
 ARXIV_BLOCKLIST = {
     "2602.04456",  # "Growth First, Care Second?" -- a different Xinyi Wang
     "2510.01560",  # "AI Foundation Model for Time Series" -- a different Xinyi Wang
+    "2611.36218",  # "Likelihood inference for cure models" -- a different Xinyi Wang
 }
 MAX_RESULTS = 300
 WINDOW_DAYS = 365          # how far back to keep papers
